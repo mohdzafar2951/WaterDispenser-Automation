@@ -1,0 +1,28 @@
+{
+  "TC_04_dispensingAccuracy": {
+    "quantitiesMl": [
+      100,
+      250,
+      500,
+      750,
+      1000
+    ],
+    "initialState": "Ready",
+    "expectedAppState": "Completed",
+    "waterLevel": "Sufficient",
+    "network": "Stable Wi-Fi",
+    "measurement": "Calibrated measuring container or digital scale",
+    "tolerance": "Confirm against approved product specification"
+  },
+  "TC_15_powerRecovery": {
+    "quantityMl": 500,
+    "initialState": "Ready",
+    "powerSequence": [
+      "Normal",
+      "Interrupted",
+      "Restored"
+    ],
+    "expectedRecoveryState": "Ready",
+    "expectedSafety": "Pump stops during power loss; no unexpected dispensing resumes"
+  }
+}
